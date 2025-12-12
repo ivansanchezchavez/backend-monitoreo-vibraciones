@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Function.Monitoreo.Vibraciones.Files": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7074",
+      "launchBrowser": false
+    }
+  }
+}

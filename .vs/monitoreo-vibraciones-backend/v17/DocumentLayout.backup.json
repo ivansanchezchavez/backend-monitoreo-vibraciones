@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Protecso\\TASA\\backend\\monitoreo-vibraciones-backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B065A36-5DEA-4F90-B84B-41DDA89D404C}|Function.Monitoreo.Vibraciones.Scheduler\\Function.Monitoreo.Vibraciones.Scheduler.csproj|d:\\protecso\\tasa\\backend\\monitoreo-vibraciones-backend\\function.monitoreo.vibraciones.scheduler\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B065A36-5DEA-4F90-B84B-41DDA89D404C}|Function.Monitoreo.Vibraciones.Scheduler\\Function.Monitoreo.Vibraciones.Scheduler.csproj|solutionrelative:function.monitoreo.vibraciones.scheduler\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{099DB963-E927-41A3-8DE6-38ACD8DF94FE}|Function.Monitoreo.Vibraciones.Files\\Function.Monitoreo.Vibraciones.Files.csproj|d:\\protecso\\tasa\\backend\\monitoreo-vibraciones-backend\\function.monitoreo.vibraciones.files\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{099DB963-E927-41A3-8DE6-38ACD8DF94FE}|Function.Monitoreo.Vibraciones.Files\\Function.Monitoreo.Vibraciones.Files.csproj|solutionrelative:function.monitoreo.vibraciones.files\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3A678CC-3A63-425B-8F70-F504853ED515}|Function.Monitoreo.Vibraciones.Logic\\Function.Monitoreo.Vibraciones.Logic.csproj|d:\\protecso\\tasa\\backend\\monitoreo-vibraciones-backend\\function.monitoreo.vibraciones.logic\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3A678CC-3A63-425B-8F70-F504853ED515}|Function.Monitoreo.Vibraciones.Logic\\Function.Monitoreo.Vibraciones.Logic.csproj|solutionrelative:function.monitoreo.vibraciones.logic\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E988EFF2-5A71-4852-873C-DE1293324435}|Function.Monitoreo.Vibraciones.Core\\Function.Monitoreo.Vibraciones.Core.csproj|d:\\protecso\\tasa\\backend\\monitoreo-vibraciones-backend\\function.monitoreo.vibraciones.core\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E988EFF2-5A71-4852-873C-DE1293324435}|Function.Monitoreo.Vibraciones.Core\\Function.Monitoreo.Vibraciones.Core.csproj|solutionrelative:function.monitoreo.vibraciones.core\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E2BE69A-D150-4271-84D8-C0C09BC49935}|Function.Monitoreo.Vibraciones.Auth\\Function.Monitoreo.Vibraciones.Auth.csproj|d:\\protecso\\tasa\\backend\\monitoreo-vibraciones-backend\\function.monitoreo.vibraciones.auth\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E2BE69A-D150-4271-84D8-C0C09BC49935}|Function.Monitoreo.Vibraciones.Auth\\Function.Monitoreo.Vibraciones.Auth.csproj|solutionrelative:function.monitoreo.vibraciones.auth\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Function1.cs",
+              "DocumentMoniker": "D:\\Protecso\\TASA\\backend\\monitoreo-vibraciones-backend\\Function.Monitoreo.Vibraciones.Scheduler\\Function1.cs",
+              "RelativeDocumentMoniker": "Function.Monitoreo.Vibraciones.Scheduler\\Function1.cs",
+              "ToolTip": "D:\\Protecso\\TASA\\backend\\monitoreo-vibraciones-backend\\Function.Monitoreo.Vibraciones.Scheduler\\Function1.cs",
+              "RelativeToolTip": "Function.Monitoreo.Vibraciones.Scheduler\\Function1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:38:53.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Function1.cs",
+              "DocumentMoniker": "D:\\Protecso\\TASA\\backend\\monitoreo-vibraciones-backend\\Function.Monitoreo.Vibraciones.Files\\Function1.cs",
+              "RelativeDocumentMoniker": "Function.Monitoreo.Vibraciones.Files\\Function1.cs",
+              "ToolTip": "D:\\Protecso\\TASA\\backend\\monitoreo-vibraciones-backend\\Function.Monitoreo.Vibraciones.Files\\Function1.cs",
+              "RelativeToolTip": "Function.Monitoreo.Vibraciones.Files\\Function1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:34:43.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Function1.cs",
+              "DocumentMoniker": "D:\\Protecso\\TASA\\backend\\monitoreo-vibraciones-backend\\Function.Monitoreo.Vibraciones.Logic\\Function1.cs",
+              "RelativeDocumentMoniker": "Function.Monitoreo.Vibraciones.Logic\\Function1.cs",
+              "ToolTip": "D:\\Protecso\\TASA\\backend\\monitoreo-vibraciones-backend\\Function.Monitoreo.Vibraciones.Logic\\Function1.cs",
+              "RelativeToolTip": "Function.Monitoreo.Vibraciones.Logic\\Function1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:34:15.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Function1.cs",
+              "DocumentMoniker": "D:\\Protecso\\TASA\\backend\\monitoreo-vibraciones-backend\\Function.Monitoreo.Vibraciones.Core\\Function1.cs",
+              "RelativeDocumentMoniker": "Function.Monitoreo.Vibraciones.Core\\Function1.cs",
+              "ToolTip": "D:\\Protecso\\TASA\\backend\\monitoreo-vibraciones-backend\\Function.Monitoreo.Vibraciones.Core\\Function1.cs",
+              "RelativeToolTip": "Function.Monitoreo.Vibraciones.Core\\Function1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:33:37.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Function1.cs",
+              "DocumentMoniker": "D:\\Protecso\\TASA\\backend\\monitoreo-vibraciones-backend\\Function.Monitoreo.Vibraciones.Auth\\Function1.cs",
+              "RelativeDocumentMoniker": "Function.Monitoreo.Vibraciones.Auth\\Function1.cs",
+              "ToolTip": "D:\\Protecso\\TASA\\backend\\monitoreo-vibraciones-backend\\Function.Monitoreo.Vibraciones.Auth\\Function1.cs",
+              "RelativeToolTip": "Function.Monitoreo.Vibraciones.Auth\\Function1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:31:05.364Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

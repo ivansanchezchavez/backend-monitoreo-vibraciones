@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Function.Monitoreo.Vibraciones.Scheduler": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7083",
+      "launchBrowser": false
+    }
+  }
+}
